@@ -1,6 +1,6 @@
 # OneDriveApiCaller01
 
-This Python application is built to connect to the OneDrive Azure API and retrieve files from a OneDrive account.
+This Python application is built to connect to the OneDrive Azure API and retrieve a specific file (LEFT-OFF.docx) from a OneDrive account.
 
 ## Run the application
 
